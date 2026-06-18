@@ -1,0 +1,28 @@
+html,
+body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #050608;
+  color: rgb(255 255 255 / 90%);
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body,
+#app {
+  width: 100vw;
+  height: 100vh;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+  background: #050608;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

@@ -1,0 +1,13 @@
+transport: ws
+
+'/AnimationState':
+  retain: true
+  payload:
+    state:
+      type: string
+      enum: [empty, intro, play]
+
+'/Score':
+  payload:
+    id:
+      type: number

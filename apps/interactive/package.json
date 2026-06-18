@@ -1,0 +1,22 @@
+{
+  "name": "@gcos/web-animate-test-interactive",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start": "vite --host 0.0.0.0",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@theatre/core": "^0.7.2",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@theatre/studio": "^0.7.2",
+    "@types/three": "^0.184.1",
+    "typescript": "^5.3.0",
+    "vite": "^5.0.0"
+  }
+}
